@@ -22,3 +22,6 @@ I hope this website will help u lock in while studying or doing a project
 <img width="640" height="478" alt="google-good-luck-rock-daniel-1375790801" src="https://github.com/user-attachments/assets/265519ff-2d35-439c-80e6-6bef00da0d65" />
 
 
+
+
+GOOD LUCK AND HAPPY BUILDING!!!!
