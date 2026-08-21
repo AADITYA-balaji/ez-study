@@ -20,7 +20,7 @@
       --border-color: #334155;
     }
 
-    /* Themes */
+
     [data-theme="midnight"] {
       --bg-main: #090d16;
       --bg-card: #111827;
@@ -98,7 +98,7 @@
       position: relative;
     }
 
-    /* Plant Garden Sidebar */
+  
     .plant-card {
       background: var(--bg-card);
       border-radius: 1.25rem;
@@ -443,7 +443,7 @@
 <body>
 
   <div class="main-wrapper">
-    <!-- Plant Growth Garden Sidebar -->
+   
     <div class="plant-card">
       <div>
         <div class="plant-title">Focus Companion</div>
@@ -457,15 +457,14 @@
       
       <div class="plant-stage-wrapper">
         <svg class="plant-svg" id="plant-svg" viewBox="0 0 100 120">
-          <!-- Soil Mound Base -->
+      
           <ellipse cx="50" cy="112" rx="42" ry="7" fill="#3f1d0b" />
           <path d="M 8 112 Q 50 96 92 112 Z" fill="#54260e" />
           <ellipse cx="50" cy="110" rx="38" ry="6" fill="#6d3211" opacity="0.6" />
           <!-- Grass Sprigs -->
           <path d="M 18 110 Q 14 104 12 103 Q 18 106 20 110" fill="#22c55e" />
           <path d="M 80 111 Q 84 105 87 104 Q 83 107 82 111" fill="#22c55e" />
-
-          <!-- Cut / Withered Plant (Common) -->
+>
           <g id="p-stage-cut" opacity="0">
             <path d="M50 105 L49 98" stroke="#78350f" stroke-width="4" stroke-linecap="round" />
             <path d="M55 103 Q65 100 72 104" stroke="#ca8a04" stroke-width="3" fill="none" stroke-linecap="round" />
@@ -474,7 +473,7 @@
             <text x="18" y="90" font-size="18">🪓</text>
           </g>
 
-          <!-- 1. STANDARD PLANT -->
+        
           <g id="plant-standard">
             <g id="std-0" opacity="1"><circle cx="50" cy="105" r="3" fill="#854d0e" /></g>
             <g id="std-1" opacity="0">
@@ -498,7 +497,6 @@
             </g>
           </g>
 
-          <!-- 2. ROSE PLANT -->
           <g id="plant-rose" style="display: none;">
             <g id="rose-0" opacity="1"><circle cx="50" cy="105" r="3" fill="#854d0e" /></g>
             <g id="rose-1" opacity="0">
@@ -509,14 +507,14 @@
               <path d="M50 105 Q47 82 50 68" stroke="#15803d" stroke-width="4" fill="none" stroke-linecap="round" />
               <path d="M50 88 Q33 83 35 90 Q46 93 50 88" fill="#16a34a" />
               <path d="M50 78 Q67 73 65 80 Q54 83 50 78" fill="#16a34a" />
-              <!-- Small Red Bud -->
+              
               <ellipse cx="50" cy="64" rx="4" ry="6" fill="#be123c" />
             </g>
             <g id="rose-3" opacity="0">
               <path d="M50 105 Q47 75 50 58" stroke="#15803d" stroke-width="4" fill="none" />
               <path d="M50 88 Q30 83 33 90 Q46 93 50 88" fill="#16a34a" />
               <path d="M50 75 Q70 70 67 77 Q54 80 50 75" fill="#16a34a" />
-              <!-- Blooming Rose Petals -->
+           
               <circle cx="50" cy="52" r="11" fill="#e11d48" />
               <circle cx="45" cy="49" r="8" fill="#f43f5e" />
               <circle cx="55" cy="49" r="8" fill="#f43f5e" />
@@ -525,7 +523,7 @@
             </g>
           </g>
 
-          <!-- 3. APPLE TREE -->
+
           <g id="plant-apple" style="display: none;">
             <g id="apple-0" opacity="1"><circle cx="50" cy="105" r="3" fill="#854d0e" /></g>
             <g id="apple-1" opacity="0">
@@ -539,12 +537,12 @@
             </g>
             <g id="apple-3" opacity="0">
               <path d="M50 105 L50 70" stroke="#78350f" stroke-width="9" stroke-linecap="round" />
-              <!-- Foliage -->
-              <circle cx="50" cy="58" r="24" fill="#15803d" />
+              
+              <circle cx="50" cy="58" r="24" fill="#15803d" />    
               <circle cx="36" cy="54" r="18" fill="#16a34a" />
               <circle cx="64" cy="54" r="18" fill="#16a34a" />
               <circle cx="50" cy="42" r="16" fill="#22c55e" />
-              <!-- Apples -->
+              
               <circle cx="40" cy="55" r="4" fill="#dc2626" />
               <circle cx="60" cy="52" r="4" fill="#dc2626" />
               <circle cx="50" cy="65" r="4" fill="#dc2626" />
@@ -552,7 +550,7 @@
             </g>
           </g>
 
-          <!-- 4. SAKURA TREE -->
+         
           <g id="plant-sakura" style="display: none;">
             <g id="sakura-0" opacity="1"><circle cx="50" cy="105" r="3" fill="#854d0e" /></g>
             <g id="sakura-1" opacity="0">
@@ -569,12 +567,12 @@
               <path d="M50 105 Q47 80 50 68" stroke="#582f0e" stroke-width="8" stroke-linecap="round" />
               <path d="M50 82 Q32 70 28 68" stroke="#582f0e" stroke-width="4" />
               <path d="M50 76 Q68 66 72 64" stroke="#582f0e" stroke-width="4" />
-              <!-- Blossom Canopy -->
+             
               <circle cx="50" cy="52" r="22" fill="#f472b6" />
               <circle cx="32" cy="58" r="17" fill="#f472b6" />
               <circle cx="68" cy="56" r="17" fill="#fb7185" />
               <circle cx="50" cy="40" r="15" fill="#fbcfe8" />
-              <!-- Falling Blossoms -->
+              
               <circle cx="28" cy="85" r="2" fill="#f472b6" />
               <circle cx="72" cy="80" r="2" fill="#fbcfe8" />
               <circle cx="35" cy="98" r="2.5" fill="#f472b6" />
@@ -587,7 +585,7 @@
       <div class="plant-status" id="plant-status">Plant a seed by starting your session!</div>
     </div>
 
-    <!-- Main Study App -->
+   
     <div class="app-container">
       <header>
         <h1>EZ Study Studio</h1>
@@ -624,7 +622,7 @@
         </button>
       </div>
 
-      <!-- Focus Audio -->
+      
       <div class="section-card">
         <div class="section-title">
           <span>Focus Audio</span>
@@ -636,7 +634,7 @@
         </div>
       </div>
 
-      <!-- Task Checklist -->
+     
       <div class="section-card">
         <div class="section-title">
           <span>Session Goals</span>
@@ -648,7 +646,7 @@
         <ul class="task-list" id="task-list"></ul>
       </div>
 
-      <!-- Productivity Metrics -->
+     
       <div class="section-card">
         <div class="stats-grid">
           <div>
@@ -737,7 +735,7 @@
       updatePlantProgress();
     }
 
-    /* Plant Growth Visual Logic */
+    
     function renderPlantStage(stageIdx, text) {
       const cutGroup = document.getElementById('p-stage-cut');
 
@@ -873,7 +871,7 @@
       startBtn.textContent = 'Start Focus';
     }
 
-    /* Double confirmation quit logic */
+    
     function promptQuit() {
       if (isWorking && timeLeft > 0 && timeLeft < focusTime) {
         exitBtn.style.display = 'none';
